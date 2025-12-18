@@ -296,68 +296,68 @@
             <div class="row gy-5">
 
               <div class="col-lg-4 menu-item">
-                <a href="{{ asset('assets/img/menu/menu-item-1.png')}}" class="glightbox"><img src="{{ asset('assets/img/menu/menu-item-1.png')}}" class="menu-img img-fluid" alt=""></a>
-                <h4>Magnam Tiste</h4>
+                <a href="{{ asset('assets/img/tertuliaE/burrito_ensalada.png')}}" class="glightbox"><img src="{{ asset('assets/img/tertuliaE/burrito_ensalada.png')}}" class="menu-img img-fluid" alt=""></a>
+                <h4>Burrito con ensalada</h4>
                 <p class="ingredients">
-                  Lorem, deren, trataro, filede, nerada
+                  Burrito (a elegir bistec, pollo, campechano o pastor) puedes acompañarlo con ensalada (precio varía conforme a la preparación)
                 </p>
                 <p class="price">
-                  $5.95
+                  $80.00
                 </p>
               </div><!-- Menu Item -->
 
               <div class="col-lg-4 menu-item">
-                <a href="assets/img/menu/menu-item-2.png" class="glightbox"><img src="{{ asset('assets/img/menu/menu-item-2.png')}}" class="menu-img img-fluid" alt=""></a>
-                <h4>Aut Luia</h4>
+                <a href="assets/img/tertuliaE/enchiladas_esp.png" class="glightbox"><img src="{{ asset('assets/img/tertuliaE/enchiladas_esp.png')}}" class="menu-img img-fluid" alt=""></a>
+                <h4>Enchiladas especiales</h4>
                 <p class="ingredients">
-                  Lorem, deren, trataro, filede, nerada
+                  Rellenas de queso panela y acompañadas de bistec
                 </p>
                 <p class="price">
-                  $14.95
+                  $90.00
                 </p>
               </div><!-- Menu Item -->
 
               <div class="col-lg-4 menu-item">
-                <a href="assets/img/menu/menu-item-3.png" class="glightbox"><img src="assets/img/menu/menu-item-3.png" class="menu-img img-fluid" alt=""></a>
-                <h4>Est Eligendi</h4>
+                <a href="assets/img/tertuliaE/enmoladas.png" class="glightbox"><img src="assets/img/tertuliaE/enmoladas.png" class="menu-img img-fluid" alt=""></a>
+                <h4>Enmoladas</h4>
                 <p class="ingredients">
-                  Lorem, deren, trataro, filede, nerada
+                  Rellenas de pollo, preparadas con queso, crema ajonjolí y cebolla
                 </p>
                 <p class="price">
-                  $8.95
+                  $90.00
                 </p>
               </div><!-- Menu Item -->
 
               <div class="col-lg-4 menu-item">
-                <a href="{{ asset('assets/img/menu/menu-item-4.png')}}" class="glightbox"><img src="{{ asset('assets/img/menu/menu-item-4.png')}}" class="menu-img img-fluid" alt=""></a>
-                <h4>Eos Luibusdam</h4>
+                <a href="{{ asset('assets/img/tertuliaE/ensalada_bistec.png')}}" class="glightbox"><img src="{{ asset('assets/img/tertuliaE/ensalada_bistec.png')}}" class="menu-img img-fluid" alt=""></a>
+                <h4>Ensalada de bistec</h4>
                 <p class="ingredients">
-                  Lorem, deren, trataro, filede, nerada
+                  Ensalada de lechuga y a elegir frutas o verduras de temporada
                 </p>
                 <p class="price">
-                  $12.95
+                  $120.00
                 </p>
               </div><!-- Menu Item -->
 
               <div class="col-lg-4 menu-item">
-                <a href="{{ asset('assets/img/menu/menu-item-5.png')}}" class="glightbox"><img src="{{ asset('assets/img/menu/menu-item-5.png')}}" class="menu-img img-fluid" alt=""></a>
-                <h4>Eos Luibusdam</h4>
+                <a href="{{ asset('assets/img/tertuliaE/milanesa_esp_ensalada.png')}}" class="glightbox"><img src="{{ asset('assets/img/tertuliaE/milanesa_esp_ensalada.png')}}" class="menu-img img-fluid" alt=""></a>
+                <h4>Milanesa especial con ensalada</h4>
                 <p class="ingredients">
-                  Lorem, deren, trataro, filede, nerada
+                  Milanesa acompañada con ensalada y guarnición de frijoles
                 </p>
                 <p class="price">
-                  $12.95
+                  $150.00
                 </p>
               </div><!-- Menu Item -->
 
               <div class="col-lg-4 menu-item">
-                <a href="{{ asset('assets/img/menu/menu-item-6.png')}}" class="glightbox"><img src="{{ asset('assets/img/menu/menu-item-6.png')}}" class="menu-img img-fluid" alt=""></a>
-                <h4>Laboriosam Direva</h4>
+                <a href="{{ asset('assets/img/tertuliaE/milanesa_esp.png')}}" class="glightbox"><img src="{{ asset('assets/img/tertuliaE/milanesa_esp.png')}}" class="menu-img img-fluid" alt=""></a>
+                <h4>Milanesa especial</h4>
                 <p class="ingredients">
-                  Lorem, deren, trataro, filede, nerada
+                  Milanesa acompañada de dos dobladitas y guarnición de frijoles refritos 
                 </p>
                 <p class="price">
-                  $9.95
+                  $120.00
                 </p>
               </div><!-- Menu Item -->
 
@@ -374,7 +374,7 @@
             <div class="row gy-5">
 
               <div class="col-lg-4 menu-item">
-                <a href="{{ asset('assets/img/tertulia/ensalada.jpeg')}}" class="glightbox"><img src="{{ asset('assets/img/tertulia/ensalada.jpeg')}}" class="menu-img img-fluid" alt=""></a>
+                <a href="{{ asset('assets/img/tertuliaE/sandwich_ensalada.png')}}" class="glightbox"><img src="{{ asset('assets/img/tertuliaE/sandwich_ensalada.png')}}" class="menu-img img-fluid" alt=""></a>
                 <h4>Ensalada</h4>
                 <p class="ingredients">
                   Lorem, deren, trataro, filede, nerada
@@ -385,7 +385,7 @@
               </div><!-- Menu Item -->
 
               <div class="col-lg-4 menu-item">
-                <a href="{{ asset('assets/img/menu/menu-item-2.png')}}" class="glightbox"><img src="{{ asset('assets/img/menu/menu-item-2.png')}}" class="menu-img img-fluid" alt=""></a>
+                <a href="{{ asset('assets/img/tertuliaE/huevos_algusto.png')}}" class="glightbox"><img src="{{ asset('assets/img/tertuliaE/huevos_algusto.png')}}" class="menu-img img-fluid" alt=""></a>
                 <h4>Aut Luia</h4>
                 <p class="ingredients">
                   Lorem, deren, trataro, filede, nerada
