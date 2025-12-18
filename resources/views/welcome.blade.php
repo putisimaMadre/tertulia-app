@@ -92,7 +92,7 @@
             </div>
           </div>
           <div class="col-lg-5 order-1 order-lg-2 hero-img" data-aos="zoom-out">
-            <img src="{{ asset('assets/img/hero-img.png') }}" class="img-fluid animated" alt="">
+            <img src="{{ asset('assets/img/tertuliaE/intro.png') }}" class="img-fluid animated" alt="">
           </div>
         </div>
       </div>
@@ -115,23 +115,21 @@
             <img src="{{ asset('assets/img/about.jpg')}}" class="img-fluid mb-4" alt="">
             <div class="book-a-table">
               <h3>Haz una reservación</h3>
-              <p>+52 56 5555 1248</p>
+              <p>56 55 55 12 48</p>
             </div>
           </div>
           <div class="col-lg-5" data-aos="fade-up" data-aos-delay="250">
             <div class="content ps-0 ps-lg-5">
               <p class="fst-italic">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
-                magna aliqua.
+                Somos un espacio en donde puedes disfrutar un rico desayuno y pasar un rato agradable con la compañía de tu preferencia. Aquí en la tertulia nuestra misión es crear momentos y experiencias únicas.
               </p>
               <ul>
-                <li><i class="bi bi-check-circle-fill"></i> <span>Ullamco laboris nisi ut aliquip ex ea commodo consequat.</span></li>
-                <li><i class="bi bi-check-circle-fill"></i> <span>Duis aute irure dolor in reprehenderit in voluptate velit.</span></li>
-                <li><i class="bi bi-check-circle-fill"></i> <span>Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate trideta storacalaperda mastiro dolore eu fugiat nulla pariatur.</span></li>
+                <li><i class="bi bi-check-circle-fill"></i> <span>Alimentos ricos y saludables para toda la familia.</span></li>
+                <li><i class="bi bi-check-circle-fill"></i> <span>Hecho con amor, servido con sabor.</span></li>
+                <li><i class="bi bi-check-circle-fill"></i> <span>Sabor que llena, antojo que manda.</span></li>
               </ul>
               <p>
-                Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
-                velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident
+                Cada platillo es preparado meticulosamente, pensando en nuestros comensales y buscando una manera única de satisfacer todos tus sentidos
               </p>
 
               <div class="position-relative mt-4">
@@ -147,7 +145,7 @@
     </section><!-- /About Section -->
 
     <!-- Why Us Section -->
-    <section id="why-us" class="why-us section light-background">
+    <!--<section id="why-us" class="why-us section light-background">
 
       <div class="container">
 
@@ -164,7 +162,7 @@
                 <a href="#" class="more-btn"><span>Learn More</span> <i class="bi bi-chevron-right"></i></a>
               </div>
             </div>
-          </div><!-- End Why Box -->
+          </div> End Why Box
 
           <div class="col-lg-8 d-flex align-items-stretch">
             <div class="row gy-4" data-aos="fade-up" data-aos-delay="200">
@@ -175,7 +173,7 @@
                   <h4>Corporis voluptates officia eiusmod</h4>
                   <p>Consequuntur sunt aut quasi enim aliquam quae harum pariatur laboris nisi ut aliquip</p>
                 </div>
-              </div><!-- End Icon Box -->
+              </div> End Icon Box 
 
               <div class="col-xl-4" data-aos="fade-up" data-aos-delay="300">
                 <div class="icon-box d-flex flex-column justify-content-center align-items-center">
@@ -183,7 +181,7 @@
                   <h4>Ullamco laboris ladore lore pan</h4>
                   <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt</p>
                 </div>
-              </div><!-- End Icon Box -->
+              </div>End Icon Box
 
               <div class="col-xl-4" data-aos="fade-up" data-aos-delay="400">
                 <div class="icon-box d-flex flex-column justify-content-center align-items-center">
@@ -191,7 +189,7 @@
                   <h4>Labore consequatur incidid dolore</h4>
                   <p>Aut suscipit aut cum nemo deleniti aut omnis. Doloribus ut maiores omnis facere</p>
                 </div>
-              </div><!-- End Icon Box -->
+              </div> End Icon Box 
 
             </div>
           </div>
@@ -200,7 +198,7 @@
 
       </div>
 
-    </section><!-- /Why Us Section -->
+    </section>--><!-- /Why Us Section -->
 
     <!-- Stats Section -->
     <section id="stats" class="stats section dark-background">
@@ -374,46 +372,46 @@
             <div class="row gy-5">
 
               <div class="col-lg-4 menu-item">
-                <a href="{{ asset('assets/img/tertuliaE/sandwich_ensalada.png')}}" class="glightbox"><img src="{{ asset('assets/img/tertuliaE/sandwich_ensalada.png')}}" class="menu-img img-fluid" alt=""></a>
-                <h4>Ensalada</h4>
+                <a href="{{ asset('assets/img/tertuliaE/sincronizada.png')}}" class="glightbox"><img src="{{ asset('assets/img/tertuliaE/sincronizada.png')}}" class="menu-img img-fluid" alt=""></a>
+                <h4>Sincronizada</h4>
                 <p class="ingredients">
-                  Lorem, deren, trataro, filede, nerada
+                  Sincronizada Rellena de jamón, queso amarillo y queso oaxaca
                 </p>
                 <p class="price">
-                  $5.95
+                  $70.00
                 </p>
               </div><!-- Menu Item -->
 
               <div class="col-lg-4 menu-item">
                 <a href="{{ asset('assets/img/tertuliaE/huevos_algusto.png')}}" class="glightbox"><img src="{{ asset('assets/img/tertuliaE/huevos_algusto.png')}}" class="menu-img img-fluid" alt=""></a>
-                <h4>Aut Luia</h4>
+                <h4>Huevos al gusto</h4>
                 <p class="ingredients">
-                  Lorem, deren, trataro, filede, nerada
+                  A elegir jamón, salchicha, longaniza, tocino, al albañil, rancheros acompañados de guarnición de Frijoles refritos. Puedes cambiar los Frijoles por ensalada
                 </p>
                 <p class="price">
-                  $14.95
+                  $70.00
                 </p>
               </div><!-- Menu Item -->
 
               <div class="col-lg-4 menu-item">
-                <a href="{{ asset('assets/img/menu/menu-item-3.png')}}" class="glightbox"><img src="{{ asset('assets/img/menu/menu-item-3.png')}}" class="menu-img img-fluid" alt=""></a>
-                <h4>Est Eligendi</h4>
+                <a href="{{ asset('assets/img/tertuliaE/sandwich_ensalada.png')}}" class="glightbox"><img src="{{ asset('assets/img/tertuliaE/sandwich_ensalada.png')}}" class="menu-img img-fluid" alt=""></a>
+                <h4>Sandwich especial con ensalada</h4>
                 <p class="ingredients">
-                  Lorem, deren, trataro, filede, nerada
+                  A elegir jamón, salchicha, atún, huevo,  pierna, pollo. Lo puedes acompañar con ensalada
                 </p>
                 <p class="price">
-                  $8.95
+                  $120.00
                 </p>
               </div><!-- Menu Item -->
 
               <div class="col-lg-4 menu-item">
-                <a href="assets/img/menu/menu-item-4.png" class="glightbox"><img src="assets/img/menu/menu-item-4.png" class="menu-img img-fluid" alt=""></a>
-                <h4>Eos Luibusdam</h4>
+                <a href="assets/img/tertuliaE/biskets.png" class="glightbox"><img src="assets/img/tertuliaE/biskets.png" class="menu-img img-fluid" alt=""></a>
+                <h4>Bisquets preparados</h4>
                 <p class="ingredients">
-                  Lorem, deren, trataro, filede, nerada
+                  Bisquet preparado con queso philadelphia y mermelada de fresa, mermelada de zarzamora, lechera, cajeta, jamon (precio puede variar)
                 </p>
                 <p class="price">
-                  $12.95
+                  $40.00
                 </p>
               </div><!-- Menu Item -->
 
@@ -452,7 +450,7 @@
             <div class="row gy-5">
 
               <div class="col-lg-4 menu-item">
-                <a href="assets/img/menu/menu-item-1.png" class="glightbox"><img src="assets/img/menu/menu-item-1.png" class="menu-img img-fluid" alt=""></a>
+                <a href="assets/img/tertuliaE/bisquets.png" class="glightbox"><img src="assets/img/tertuliaE/bisquets.png" class="menu-img img-fluid" alt=""></a>
                 <h4>Magnam Tiste</h4>
                 <p class="ingredients">
                   Lorem, deren, trataro, filede, nerada
@@ -609,8 +607,8 @@
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
-        <h2>TESTIMONIALS</h2>
-        <p>What Are They <span class="description-title">Saying About Us</span></p>
+        <h2>TESTIMONIOS</h2>
+        <p>Lo que nuestros clientes <span class="description-title">opinan</span></p>
       </div><!-- End Section Title -->
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
@@ -640,11 +638,11 @@
                     <div class="testimonial-content">
                       <p>
                         <i class="bi bi-quote quote-icon-left"></i>
-                        <span>Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.</span>
+                        <span>La comida siempre está fresca, bien servida y con un sabor increíble. Se nota la dedicación en cada platillo.</span>
                         <i class="bi bi-quote quote-icon-right"></i>
                       </p>
-                      <h3>Saul Goodman</h3>
-                      <h4>Ceo &amp; Founder</h4>
+                      <h3>Ernesto Garcia</h3>
+                      <h4>Cliente</h4>
                       <div class="stars">
                         <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                       </div>
@@ -664,11 +662,11 @@
                     <div class="testimonial-content">
                       <p>
                         <i class="bi bi-quote quote-icon-left"></i>
-                        <span>Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid cillum eram malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.</span>
+                        <span>Probé varios platillos y todos están espectaculares. Definitivamente uno de mis lugares favoritos para comer.</span>
                         <i class="bi bi-quote quote-icon-right"></i>
                       </p>
-                      <h3>Sara Wilsson</h3>
-                      <h4>Designer</h4>
+                      <h3>Sara Arreaga</h3>
+                      <h4>Cliente</h4>
                       <div class="stars">
                         <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                       </div>
@@ -688,11 +686,11 @@
                     <div class="testimonial-content">
                       <p>
                         <i class="bi bi-quote quote-icon-left"></i>
-                        <span>Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.</span>
+                        <span>Excelente calidad, buen precio y atención de primera. 100% recomendado. “Aquí sí saben cocinar, todo está buenísimo.”</span>
                         <i class="bi bi-quote quote-icon-right"></i>
                       </p>
-                      <h3>Jena Karlis</h3>
-                      <h4>Store Owner</h4>
+                      <h3>Karla Ortega</h3>
+                      <h4>Cliente</h4>
                       <div class="stars">
                         <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                       </div>
@@ -712,11 +710,11 @@
                     <div class="testimonial-content">
                       <p>
                         <i class="bi bi-quote quote-icon-left"></i>
-                        <span>Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.</span>
+                        <span>Cada platillo sabe a hecho en casa. Siempre regreso. El mejor lugar para quitarse el antojo, sin duda.</span>
                         <i class="bi bi-quote quote-icon-right"></i>
                       </p>
-                      <h3>John Larson</h3>
-                      <h4>Entrepreneur</h4>
+                      <h3>Martha Zamora</h3>
+                      <h4>Cliente</h4>
                       <div class="stars">
                         <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                       </div>
@@ -738,7 +736,7 @@
     </section><!-- /Testimonials Section -->
 
     <!-- Events Section -->
-    <section id="events" class="events section">
+    <!--<section id="events" class="events section">
 
       <div class="container-fluid" data-aos="fade-up" data-aos-delay="100">
 
@@ -776,7 +774,7 @@
               <p class="description">
                 Quo corporis voluptas ea ad. Consectetur inventore sapiente ipsum voluptas eos omnis facere. Enim facilis veritatis id est rem repudiandae nulla expedita quas.
               </p>
-            </div><!-- End Event item -->
+            </div>
 
             <div class="swiper-slide event-item d-flex flex-column justify-content-end" style="background-image: url(assets/img/events-2.jpg)">
               <h3>Private Parties</h3>
@@ -784,15 +782,14 @@
               <p class="description">
                 In delectus sint qui et enim. Et ab repudiandae inventore quaerat doloribus. Facere nemo vero est ut dolores ea assumenda et. Delectus saepe accusamus aspernatur.
               </p>
-            </div><!-- End Event item -->
-
+            </div>
             <div class="swiper-slide event-item d-flex flex-column justify-content-end" style="background-image: url(assets/img/events-3.jpg)">
               <h3>Birthday Parties</h3>
               <div class="price align-self-start">$499</div>
               <p class="description">
                 Laborum aperiam atque omnis minus omnis est qui assumenda quos. Quis id sit quibusdam. Esse quisquam ducimus officia ipsum ut quibusdam maxime. Non enim perspiciatis.
               </p>
-            </div><!-- End Event item -->
+            </div>
 
             <div class="swiper-slide event-item d-flex flex-column justify-content-end" style="background-image: url(assets/img/events-4.jpg)">
               <h3>Wedding Parties</h3>
@@ -800,7 +797,7 @@
               <p class="description">
                 Laborum aperiam atque omnis minus omnis est qui assumenda quos. Quis id sit quibusdam. Esse quisquam ducimus officia ipsum ut quibusdam maxime. Non enim perspiciatis.
               </p>
-            </div><!-- End Event item -->
+            </div>
 
           </div>
           <div class="swiper-pagination"></div>
@@ -808,16 +805,16 @@
 
       </div>
 
-    </section><!-- /Events Section -->
+    </section> --> <!-- /Events Section -->
 
     <!-- Chefs Section -->
-    <section id="chefs" class="chefs section">
+    <!--<section id="chefs" class="chefs section">
 
-      <!-- Section Title -->
+      
       <div class="container section-title" data-aos="fade-up">
         <h2>chefs</h2>
         <p><span>Our</span> <span class="description-title">Proffesional Chefs<br></span></p>
-      </div><!-- End Section Title -->
+      </div>
 
       <div class="container">
 
@@ -840,7 +837,7 @@
                 <p>Velit aut quia fugit et et. Dolorum ea voluptate vel tempore tenetur ipsa quae aut. Ipsum exercitationem iure minima enim corporis et voluptate.</p>
               </div>
             </div>
-          </div><!-- End Chef Team Member -->
+          </div>
 
           <div class="col-lg-4 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="200">
             <div class="team-member">
@@ -859,7 +856,7 @@
                 <p>Quo esse repellendus quia id. Est eum et accusantium pariatur fugit nihil minima suscipit corporis. Voluptate sed quas reiciendis animi neque sapiente.</p>
               </div>
             </div>
-          </div><!-- End Chef Team Member -->
+          </div>
 
           <div class="col-lg-4 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="300">
             <div class="team-member">
@@ -878,13 +875,13 @@
                 <p>Vero omnis enim consequatur. Voluptas consectetur unde qui molestiae deserunt. Voluptates enim aut architecto porro aspernatur molestiae modi.</p>
               </div>
             </div>
-          </div><!-- End Chef Team Member -->
+          </div>
 
         </div>
 
       </div>
 
-    </section><!-- /Chefs Section -->
+    </section>--><!-- /Chefs Section -->
 
     <!-- Book A Table Section -->
     <section id="book-a-table" class="book-a-table section">
@@ -948,8 +945,8 @@
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
-        <h2>Gallery</h2>
-        <p><span>Check</span> <span class="description-title">Our Gallery</span></p>
+        <h2>Galeria</h2>
+        <p><span>Mira</span> <span class="description-title">nuestra galeria</span></p>
       </div><!-- End Section Title -->
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
@@ -986,14 +983,15 @@
             }
           </script>
           <div class="swiper-wrapper align-items-center">
-            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/gallery-1.jpg"><img src="assets/img/gallery/gallery-1.jpg" class="img-fluid" alt=""></a></div>
-            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/gallery-2.jpg"><img src="assets/img/gallery/gallery-2.jpg" class="img-fluid" alt=""></a></div>
-            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/gallery-3.jpg"><img src="assets/img/gallery/gallery-3.jpg" class="img-fluid" alt=""></a></div>
-            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/gallery-4.jpg"><img src="assets/img/gallery/gallery-4.jpg" class="img-fluid" alt=""></a></div>
-            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/gallery-5.jpg"><img src="assets/img/gallery/gallery-5.jpg" class="img-fluid" alt=""></a></div>
-            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/gallery-6.jpg"><img src="assets/img/gallery/gallery-6.jpg" class="img-fluid" alt=""></a></div>
-            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/gallery-7.jpg"><img src="assets/img/gallery/gallery-7.jpg" class="img-fluid" alt=""></a></div>
-            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/gallery/gallery-8.jpg"><img src="assets/img/gallery/gallery-8.jpg" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/burrito.png"><img src="assets/img/tertuliaG/burrito.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/burrito_2.png"><img src="assets/img/tertuliaG/burrito_2.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/burrito_ensalada.png"><img src="assets/img/tertuliaG/burrito_ensalada.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/club_sandwich_2.png"><img src="assets/img/tertuliaG/club_sandwich_2.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/club_sandwich_3.png"><img src="assets/img/tertuliaG/club_sandwich_3.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/club_sandwich_4.png"><img src="assets/img/tertuliaG/club_sandwich_4.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/club_sandwich_5.png"><img src="assets/img/tertuliaG/club_sandwich_5.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/dona.png"><img src="assets/img/tertuliaG/dona.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/dona_2.png"><img src="assets/img/tertuliaG/dona_2.png" class="img-fluid" alt=""></a></div>
           </div>
           <div class="swiper-pagination"></div>
         </div>
