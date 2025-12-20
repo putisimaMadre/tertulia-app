@@ -46,8 +46,8 @@
           <li><a href="#hero" class="active">Inicio<br></a></li>
           <li><a href="#about">Quienes somos</a></li>
           <li><a href="#menu">Menu</a></li>
-          <li><a href="#events">Galeria</a></li>
-          <li><a href="#chefs">Chefs</a></li>
+          <!--<li><a href="#events">Galeria</a></li>
+          <li><a href="#chefs">Chefs</a></li>-->
           <li><a href="#gallery">Nuestro Menu</a></li>
           <!--<li class="dropdown"><a href="#"><span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
             <ul>
@@ -71,7 +71,7 @@
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
 
-      <a class="btn-getstarted" href="#book-a-table">Haz una reservación</a>
+      <!--<a class="btn-getstarted" href="#book-a-table">Haz una reservación</a>-->
 
     </div>
   </header>
@@ -88,8 +88,8 @@
             <p data-aos="fade-up" data-aos-delay="100">Somos un equipo de personas que disfrutan de su trabajo y sobre todo de darle gusto a nuestros comensales</p>
             <div class="d-flex" data-aos="fade-up" data-aos-delay="200">
               <a href="#menu" class="btn-get-started">Menu</a>
-              <a href="https://www.youtube.com/watch?v=Y7f98aduVJ8" class="glightbox btn-watch-video d-flex align-items-center"><i class="bi bi-play-circle"></i><span>Mira nuestros videos</span></a>
-            </div>
+              <!--<a href="https://www.youtube.com/watch?v=Y7f98aduVJ8" class="glightbox btn-watch-video d-flex align-items-center"><i class="bi bi-play-circle"></i><span>Mira nuestros videos</span></a>
+            </div>-->
           </div>
           <div class="col-lg-5 order-1 order-lg-2 hero-img" data-aos="zoom-out">
             <img src="{{ asset('assets/img/tertuliaE/intro.png') }}" class="img-fluid animated" alt="">
@@ -114,7 +114,7 @@
           <div class="col-lg-7" data-aos="fade-up" data-aos-delay="100">
             <img src="{{ asset('assets/img/about.jpg')}}" class="img-fluid mb-4" alt="">
             <div class="book-a-table">
-              <h3>Haz una reservación</h3>
+              <!--<h3>Haz una reservación</h3>-->
               <p>56 55 55 12 48</p>
             </div>
           </div>
@@ -405,7 +405,7 @@
               </div><!-- Menu Item -->
 
               <div class="col-lg-4 menu-item">
-                <a href="assets/img/tertuliaE/biskets.png" class="glightbox"><img src="assets/img/tertuliaE/biskets.png" class="menu-img img-fluid" alt=""></a>
+                <a href="assets/img/tertuliaE/bisquets.png" class="glightbox"><img src="assets/img/tertuliaE/bisquets.png" class="menu-img img-fluid" alt=""></a>
                 <h4>Bisquets preparados</h4>
                 <p class="ingredients">
                   Bisquet preparado con queso philadelphia y mermelada de fresa, mermelada de zarzamora, lechera, cajeta, jamon (precio puede variar)
@@ -884,13 +884,13 @@
     </section>--><!-- /Chefs Section -->
 
     <!-- Book A Table Section -->
-    <section id="book-a-table" class="book-a-table section">
+    <!--<section id="book-a-table" class="book-a-table section">
 
-      <!-- Section Title -->
+      
       <div class="container section-title" data-aos="fade-up">
         <h2>PROXIMAMENTE</h2>
         <p><span>Reserve su</span> <span class="description-title">estancia con nosotros<br></span></p>
-      </div><!-- End Section Title -->
+      </div>
 
       <div class="container">
 
@@ -932,13 +932,13 @@
                 <button type="submit">Haz una reservación</button>
               </div>
             </form>
-          </div><!-- End Reservation Form -->
+          </div>
 
         </div>
 
       </div>
 
-    </section><!-- /Book A Table Section -->
+    </section>--><!-- /Book A Table Section -->
 
     <!-- Gallery Section -->
     <section id="gallery" class="gallery section light-background">
@@ -992,6 +992,58 @@
             <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/club_sandwich_5.png"><img src="assets/img/tertuliaG/club_sandwich_5.png" class="img-fluid" alt=""></a></div>
             <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/dona.png"><img src="assets/img/tertuliaG/dona.png" class="img-fluid" alt=""></a></div>
             <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/dona_2.png"><img src="assets/img/tertuliaG/dona_2.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/dona_3.png"><img src="assets/img/tertuliaG/dona_3.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/enchiladas_esp_1.png"><img src="assets/img/tertuliaG/enchiladas_esp_1.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/enchiladas_zuizas.png"><img src="assets/img/tertuliaG/enchiladas_zuizas.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/enmoladas.png"><img src="assets/img/tertuliaG/enmoladas.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/ensalada.png"><img src="assets/img/tertuliaG/ensalada.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/ensalada_1.png"><img src="assets/img/tertuliaG/ensalada_1.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/ensalada_2.png"><img src="assets/img/tertuliaG/ensalada_2.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/ensalada_bistec.png"><img src="assets/img/tertuliaG/ensalada_bistec.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/ensalada_bistec_2.png"><img src="assets/img/tertuliaG/ensalada_bistec_2.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/ensalada_llevar.png"><img src="assets/img/tertuliaG/ensalada_llevar.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/ensalada_pasta.png"><img src="assets/img/tertuliaG/ensalada_pasta.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/ensalada_pollo.png"><img src="assets/img/tertuliaG/ensalada_pollo.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/hot_cakes.png"><img src="assets/img/tertuliaG/hot_cakes.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/hot_cakes_2.png"><img src="assets/img/tertuliaG/hot_cakes_2.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/huevos_al_gusto.png"><img src="assets/img/tertuliaG/huevos_al_gusto.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/milanesa_esp_1.png"><img src="assets/img/tertuliaG/milanesa_esp_1.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/milanesa_esp_2.png"><img src="assets/img/tertuliaG/milanesa_esp_2.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/milanesa_esp_3.png"><img src="assets/img/tertuliaG/milanesa_esp_3.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/mix_1.png"><img src="assets/img/tertuliaG/mix_1.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/mix_2.png"><img src="assets/img/tertuliaG/mix_2.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/mix_3.png"><img src="assets/img/tertuliaG/mix_3.png" class="img-fluid" alt=""></a></div><div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/milanesa_esp_1.png"><img src="assets/img/tertuliaG/milanesa_esp_1.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/mix_4.png"><img src="assets/img/tertuliaG/mix_4.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/mix_6.png"><img src="assets/img/tertuliaG/mix_6.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/mix_8.png"><img src="assets/img/tertuliaG/mix_8.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/mix_9.png"><img src="assets/img/tertuliaG/mix_9.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/mix_10.png"><img src="assets/img/tertuliaG/mix_10.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/mix_11.png"><img src="assets/img/tertuliaG/mix_11.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/omelette.png"><img src="assets/img/tertuliaG/omelette.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/omelette_2.png"><img src="assets/img/tertuliaG/omelette_2.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/omelette_3.png"><img src="assets/img/tertuliaG/omelette_3.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/omelette_4.png"><img src="assets/img/tertuliaG/omelette_4.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/omelette_5.png"><img src="assets/img/tertuliaG/omelette_5.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/omelette_6.png"><img src="assets/img/tertuliaG/omelette_6.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/pan_1.png"><img src="assets/img/tertuliaG/pan_1.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/pan_2.png"><img src="assets/img/tertuliaG/pan_2.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/pan_3.png"><img src="assets/img/tertuliaG/pan_3.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/pan_4.png"><img src="assets/img/tertuliaG/pan_4.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/pan_5.png"><img src="assets/img/tertuliaG/pan_5.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/pan_6.png"><img src="assets/img/tertuliaG/pan_6.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/pan_7.png"><img src="assets/img/tertuliaG/pan_7.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/sandwich.png"><img src="assets/img/tertuliaG/sandwich.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/sandwich_1.png"><img src="assets/img/tertuliaG/sandwich_1.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/sandwich_1.png"><img src="assets/img/tertuliaG/sandwich_1.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/sandwich_2.png"><img src="assets/img/tertuliaG/sandwich_2.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/sincronizada.png"><img src="assets/img/tertuliaG/sincronizada.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/torta.png"><img src="assets/img/tertuliaG/torta.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/torta_1.png"><img src="assets/img/tertuliaG/torta_1.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/torta_1.png"><img src="assets/img/tertuliaG/torta_1.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/torta_2.png"><img src="assets/img/tertuliaG/torta_2.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/torta_3.png"><img src="assets/img/tertuliaG/torta_3.png" class="img-fluid" alt=""></a></div>
+            <div class="swiper-slide"><a class="glightbox" data-gallery="images-gallery" href="assets/img/tertuliaG/torta_4.png"><img src="assets/img/tertuliaG/torta_4.png" class="img-fluid" alt=""></a></div>
+            
           </div>
           <div class="swiper-pagination"></div>
         </div>
